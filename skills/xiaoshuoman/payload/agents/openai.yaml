@@ -1,0 +1,4 @@
+interface:
+  display_name: "xiaoshuoman"
+  short_description: "小说漫分镜与配套角色、场景资产，默认全文保留，支持精简和悠悠漫V1"
+  default_prompt: "请用 $xiaoshuoman 按本次范围和既有确认制作或修订小说漫分镜或配套角色、场景资产，按约定格式交付并完成相应核对。"
